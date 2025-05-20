@@ -1,0 +1,83 @@
+body {
+  background-color: #808080;
+}
+
+.card {
+  border-radius: 10px;
+  border: none;
+}
+
+#alert-container {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 500px;
+  z-index: 1000;
+}
+
+.alert {
+  animation: fadeIn 0.3s;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.alert.fade {
+  transition: opacity 0.15s linear;
+}
+
+.alert.fade:not(.show) {
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from { 
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  to { 
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Estilo para o footer */
+footer {
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+/* Ajuste de margem para o conteúdo principal */
+body {
+  padding-bottom: 60px; /* Altura do footer */
+}
+
+/* Versão mobile */
+@media (max-width: 768px) {
+  footer {
+      font-size: 0.9rem;
+      padding: 10px 0;
+  }
+  body {
+      padding-bottom: 50px;
+  }
+}
+
+
+
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+  display: none;
+  width: 100%;
+  margin-top: 0.25rem;
+  font-size: 0.875em;
+  color: #dc3545;
+}
+
+.is-invalid ~ .invalid-feedback {
+  display: block;
+}

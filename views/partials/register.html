@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel Francisco Rocha">
+    <title>Cadastro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="alert-container"></div>
+
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+        <div class="card p-4 shadow" style="width: 100%; max-width: 400px;">
+            <div class="text-center mb-4">
+                <h2 class="text-primary">Cadastro</h2>
+                <p class="text-muted">Crie sua conta</p>
+            </div>
+
+            <form id="registerForm">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Usuário</label>
+                    <input type="text" class="form-control" id="username" name="username" required>
+                </div>
+                <div class="mb-3">
+                    <label for="senha" class="form-label">Senha</label>
+                    <input type="password" class="form-control" id="senha" name="senha" required>
+                </div>
+                <div class="mb-3">
+                    <label for="confirmarSenha" class="form-label">Confirmar Senha</label>
+                    <input type="password" class="form-control" id="confirmarSenha" required>
+                    <div class="invalid-feedback">As senhas não coincidem!</div>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Cadastrar</button>
+            </form>
+
+            <div class="mt-3 text-center">
+                <p>Já tem conta? <a href="/login" class="text-decoration-none">Faça login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <footer class="fixed-bottom bg-dark text-white py-3">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-6 text-center text-md-start">
+                  <span>Desenvolvido por <strong>Gabriel Francisco Rocha</strong> © 2025</span>
+              </div>
+              <div class="col-md-6 text-center text-md-end">
+                  <a href="https://github.com/pimnboso" class="text-white me-3"><i class="bi bi-github"></i></a>
+                  <a href="https://www.linkedin.com/in/gabriel-francisco-rocha-351174255/" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+</body>
+</html>
